@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "Instagram Comment Scraper",
+  "version": "0.1.0",
+  "description": "Chrome extension to scrape comments from Instagram posts and export to CSV/JSON.",
+  "homepage_url": "https://ilhammaulana.id/",
+  "permissions": ["scripting", "activeTab", "downloads", "tabs"],
+  "host_permissions": ["https://www.instagram.com/*"],
+  "action": {
+    "default_title": "IG Comment Scraper",
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://www.instagram.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}

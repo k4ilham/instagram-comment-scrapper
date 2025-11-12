@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>IG Comment Scraper</title>
+    <style>
+      body { font-family: system-ui, Arial, sans-serif; margin: 12px; }
+      h1 { font-size: 16px; margin: 0 0 8px; }
+      .btn { display: block; width: 100%; padding: 8px 10px; margin: 6px 0; border: 1px solid #ccc; border-radius: 6px; background: #fff; cursor: pointer; }
+      .btn.primary { background: #0a84ff; color: #fff; border-color: #0a84ff; }
+      small { color: #666; display: block; margin-top: 6px; }
+      #tableWrap { max-height: 220px; overflow: auto; border: 1px solid #eee; border-radius: 6px; }
+      table { border-collapse: collapse; width: 100%; font-size: 12px; }
+      thead th { position: sticky; top: 0; background: #fafafa; border-bottom: 1px solid #eee; text-align: left; padding: 6px; }
+      tbody td { border-bottom: 1px solid #f1f1f1; padding: 6px; vertical-align: top; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+      .truncate { max-width: 360px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    </style>
+  </head>
+  <body>
+    <h1>Instagram Comment Scraper</h1>
+    <div id="status" style="margin:8px 0; color:#333">Not checked yet. Press "Scrape Now".</div>
+    <button id="checkBtn" class="btn">Scrape Now</button>
+    <button id="scrapeCsv" class="btn primary" disabled>Export CSV (use preview result)</button>
+    <button id="scrapeJson" class="btn" disabled>Export JSON (use preview result)</button>
+    <div id="tableWrap" style="margin-top:8px; display:none;">
+      <table id="previewTable">
+        <thead>
+          <tr>
+            <th class="mono">username</th>
+            <th>text</th>
+            <th class="mono">timestamp</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+    <small>Tips: open an Instagram post page, run Scrape Now, then export.</small>
+    <small>Created by Ilham Maulana — <a href="https://ilhammaulana.id/" target="_blank" rel="noopener noreferrer">ilhammaulana.id</a></small>
+    <script src="popup.js"></script>
+  </body>
+</html>
